@@ -1,0 +1,6 @@
+# format: Caption=String do wysłania
+Restart=restart\r\n
+Help=Help\r\n
+Sesja na MP=cmd_line_diag_client raw -d 22F12E\r\n
+sleep=sleep\r\n
+
